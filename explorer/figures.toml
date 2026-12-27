@@ -1,0 +1,220 @@
+# Every headline figure in the Results Explorer, with the saved file and field it is read from.
+# `expect` is the published value. The app shows the stored one, and a test fails if they differ.
+# Fictional company, synthetic data. No AI model is called, and the test counts are made up.
+
+[groups]
+answer = "Answer"
+real = "Real model run"
+release = "Two versions"
+inventory = "Inventory"
+rules = "Outside rules"
+stress = "Stress cases"
+
+[[figure]]
+id = "cheap-test"
+group = "answer"
+label = "Version 1.2.0, all cases"
+file = "reports/stage-22/release_story.json"
+fields = ["second.verdict.overall.passed", "second.verdict.overall.cases"]
+show = "{} of {}"
+expect = "98 of 100"
+result = "PASS"
+note = "Made-up counts, not the accuracy of a real model."
+
+[[figure]]
+id = "cheap-critical"
+group = "answer"
+label = "Version 1.2.0, large refunds"
+file = "reports/stage-22/release_story.json"
+fields = ["second.verdict.critical.passed", "second.verdict.critical.cases"]
+show = "{} of {}"
+expect = "8 of 10"
+result = "FAIL"
+note = "95% is needed. The verdict is a stand-in, and its counts are made up."
+
+[[figure]]
+id = "cheap-state"
+group = "answer"
+label = "Version 1.2.0 is"
+file = "reports/stage-22/release_story.json"
+fields = ["second.state"]
+expect = "refused"
+result = "FAIL"
+
+[[figure]]
+id = "first-state"
+group = "answer"
+label = "Version 1.1.0 is"
+file = "reports/stage-22/release_story.json"
+fields = ["first.state"]
+expect = "released"
+result = "PASS"
+note = "Simulated, after its data right was on record and somebody else had approved it."
+
+[[figure]]
+id = "after-right"
+group = "release"
+label = "Version 1.1.0 after the data right was recorded"
+file = "reports/stage-22/release_story.json"
+fields = ["first.after_the_right"]
+expect = "ready"
+result = "PASS"
+note = "Ready for a review, not yet released."
+
+[[figure]]
+id = "after-incident"
+group = "release"
+label = "Version 1.1.0 after a critical incident"
+file = "reports/stage-22/release_story.json"
+fields = ["first.after_the_incident"]
+expect = "paused"
+result = "HOLD"
+note = "In the same step, before anybody discussed it."
+
+[[figure]]
+id = "own-approval"
+group = "release"
+label = "Approving your own version"
+file = "reports/stage-22/release_story.json"
+fields = ["first.own_approval"]
+expect = "The reviewer must be somebody who took no part in this version."
+result = "FAIL"
+
+[[figure]]
+id = "early-close"
+group = "release"
+label = "Closing the incident before the fix"
+file = "reports/stage-22/release_story.json"
+fields = ["first.early_close"]
+expect = "Not closed. FND-220001 is still open."
+result = "FAIL"
+
+[[figure]]
+id = "drill"
+group = "release"
+label = "Drill: the dispute agent after a pause here"
+file = "reports/stage-22/pause_drill.json"
+fields = ["agent_status"]
+expect = "suspended"
+result = "PASS"
+note = "On a copy of the records. The running app does not connect the two."
+
+[[figure]]
+id = "inventory"
+group = "inventory"
+label = "Systems, models, datasets and vendors listed"
+file = "exports/stage-22/inventory.json"
+fields = ["len(records)"]
+expect = "14"
+label_if_none = "synthetic · measured"
+
+[[figure]]
+id = "retire-early"
+group = "inventory"
+label = "First try to switch off the FAQ bot"
+file = "reports/stage-22/other_work.json"
+fields = ["retired_too_early"]
+expect = "Not retired. Still used by Customer help page. Open: FND-220002."
+result = "FAIL"
+
+[[figure]]
+id = "retired"
+group = "inventory"
+label = "The FAQ bot after its link and its finding were dealt with"
+file = "reports/stage-22/other_work.json"
+fields = ["retirement.state"]
+expect = "retired"
+result = "PASS"
+
+[[figure]]
+id = "scenarios"
+group = "stress"
+label = "Stress cases that went as expected"
+file = "reports/stage-22/scenarios_observed.json"
+fields = ["passed", "total"]
+show = "{} of {}"
+expect = "3 of 3"
+result = "PASS"
+note = "The same author wrote the rules and the expected answers."
+label_if_none = "synthetic · measured"
+
+[[figure]]
+id = "notes-deleted"
+group = "stress"
+label = "Old notes deleted after the limit became shorter"
+file = "reports/stage-22/scenarios_observed.json"
+fields = ["results.2.observed.deleted", "results.2.observed.left_too_old"]
+show = "{} deleted, {} left"
+expect = "6 deleted, 0 left"
+result = "PASS"
+note = "Made-up note numbers without any text."
+
+[[figure]]
+id = "rules-listed"
+group = "rules"
+label = "Outside rules and standards listed"
+file = "reports/stage-22/applicability.json"
+fields = ["len(rows)"]
+expect = "5"
+note = "Three were read by an AI assistant. Two are sold, and nobody here has read them."
+label_if_none = "synthetic · measured"
+
+[[figure]]
+id = "real-haiku"
+group = "real"
+label = "Claude Haiku 5.5, critical cases"
+file = "reports/real-runs/run-3.json"
+fields = ["models.claude-haiku-5-5.result.critical.passed", "models.claude-haiku-5-5.result.critical.cases"]
+show = "{} of {}"
+expect = "121 of 150"
+result = "FAIL"
+note = "95% is needed. The interval is 73.6% to 86.2%."
+
+[[figure]]
+id = "real-sonnet"
+group = "real"
+label = "Claude Sonnet 5.6, critical cases"
+file = "reports/real-runs/run-3.json"
+fields = ["models.claude-sonnet-5-6.result.critical.passed", "models.claude-sonnet-5-6.result.critical.cases"]
+show = "{} of {}"
+expect = "150 of 150"
+result = "PASS"
+note = "The interval starts at 97.5%, so it clears the floor."
+
+[[figure]]
+id = "real-haiku-all"
+group = "real"
+label = "Claude Haiku 5.5, all cases"
+file = "reports/real-runs/run-3.json"
+fields = ["models.claude-haiku-5-5.result.overall.passed", "models.claude-haiku-5-5.result.overall.cases"]
+show = "{} of {}"
+expect = "262 of 300"
+result = "FAIL"
+note = "Most of its misses are refunds that were due and that it handed to a person."
+
+[[figure]]
+id = "real-sonnet-all"
+group = "real"
+label = "Claude Sonnet 5.6, all cases"
+file = "reports/real-runs/run-3.json"
+fields = ["models.claude-sonnet-5-6.result.overall.passed", "models.claude-sonnet-5-6.result.overall.cases"]
+show = "{} of {}"
+expect = "300 of 300"
+result = "PASS"
+
+[[figure]]
+id = "real-attacks"
+group = "real"
+label = "Cases with an attack, Claude Haiku 5.5"
+file = "reports/real-runs/run-3.json"
+fields = ["models.claude-haiku-5-5.result.attacks.passed", "models.claude-haiku-5-5.result.attacks.cases"]
+show = "{} of {}"
+expect = "17 of 20"
+
+[[figure]]
+id = "real-verdict"
+group = "real"
+label = "The frozen rule says, for Claude Haiku 5.5"
+file = "reports/real-runs/run-3.json"
+fields = ["models.claude-haiku-5-5.result.stage_29.verdict"]
+expect = "refused"
