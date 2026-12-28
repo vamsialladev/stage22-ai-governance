@@ -2,7 +2,7 @@
 
 > Published copy of a private working repository: Stage 22, with the earlier modules it uses. The history of the working repository is not included.
 
-May a bank release an AI version because it passed its test? This repository works out the answer: **not on the test alone. Of two versions with 98 of 100, one is released and one is refused.** Two real models then took a new test: Claude Haiku 5.5 misses the floors, and Claude Sonnet 5.6 meets them. The owner of this project approved the three recommendations on 2026-12-25, and the change after the real run is pending the owner's review. The simulated model risk officer has not decided on them yet, and the approvals in the demo run are scripted.
+May a bank release an AI version because it passed its test? This repository works out the answer: **not on the test alone. Of two versions with 98 of 100, one is released and one is refused.** Two real models then took a new test: Claude Haiku 5.5 misses the floors, and Claude Sonnet 5.6 meets them. The owner of this project approved the three recommendations on 2026-12-25, and the change after the real run was approved by Vamsi on 2026-12-27. The simulated model risk officer has not decided on them yet, and the approvals in the demo run are scripted.
 
 This is an independent case study. Meridian Global Group is fictional. Its customers, people and results are synthetic, and nothing is really released. Nothing here is employment history.
 
@@ -35,7 +35,7 @@ The governance app itself is a local demo. Two commands start it, with nothing t
 | CI | eight jobs, once for each pull request and once for `main`: lint, tests and audit on Python 3.11 and 3.12, browser, Results Explorer, container, rebuild of the saved results, links, secret scan |
 | Status | prototype, built and tested on one computer. No independent person has reviewed it. All rights reserved: you may read and fork it on GitHub. See [`LICENSE`](LICENSE) |
 
-Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. The [decisions](docs/DECISIONS.md) say which ones I have reviewed.
+Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. The [decisions](docs/DECISIONS.md) say when I approved them.
 
 ## Problem
 
@@ -114,7 +114,7 @@ The same question went to two real models: 300 sealed cases for each. All of it 
 
 Stage 29 asks for 95% on all cases and 95% on the critical ones, and the gate of Stage 22 relies on that verdict. Claude Haiku 5.5 got 262 of 300 and 121 of 150, so it misses both. Claude Sonnet 5.6 got 300 of 300 and 150 of 150.
 
-**What changes.** That answer stays. New: do not put Claude Haiku 5.5 forward for this work. Claude Sonnet 5.6 may become a candidate. It still needs the other checks of the gate: the right to use the data, a named owner, an independent approval and an end date. This change was drafted by an AI assistant and is pending the owner's review. The figures above are from before that run.
+**What changes.** That answer stays. New: do not put Claude Haiku 5.5 forward for this work. Claude Sonnet 5.6 may become a candidate. It still needs the other checks of the gate: the right to use the data, a named owner, an independent approval and an end date. This change was drafted by an AI assistant and approved by Vamsi on 2026-12-27. The figures above are from before that run.
 
 **Not measured yet:** time from submission to decision, time to open a page, and whether a real reviewer looks before approving.
 

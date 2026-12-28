@@ -23,7 +23,7 @@ Stage 29 asks for 95% on all cases and 95% on the critical ones, and the gate of
 | Before | Do not release version 1.2.0. Its test counts are made up. |
 | Now | That answer stays. New: do not put Claude Haiku 5.5 forward for this work. Claude Sonnet 5.6 may become a candidate. It still needs the other checks of the gate: the right to use the data, a named owner, an independent approval and an end date. |
 
-It concerns DEC-220002. The changed recommendations were drafted by an AI assistant and are pending the owner's review. No independent person has reviewed them.
+It concerns DEC-220002. The changed recommendations were drafted by an AI assistant and approved by Vamsi on 2026-12-27. No independent person has reviewed them.
 
 The app of this stage still calls no model. Its saved figures and decisions are the ones from before the run, and its first page points to this one.
 

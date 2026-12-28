@@ -3,7 +3,7 @@
 What to inspect, and what is not proven. The bank is fictional, all data is synthetic and all roles are simulated.
 
 **Independent review: pending.** The owner approved [the three recommendations](COMMITTEE_DECISION.md) on 2026-12-25. That is not an independent review. The technical
-choices, D-67 to D-74, were drafted by an AI coding assistant, and the owner has not gone through them one by one.
+choices, D-67 to D-74, were drafted by an AI coding assistant and approved by Vamsi on 2026-12-27.
 
 | Area | What to read | What backs it up | Not proven |
 |---|---|---|---|

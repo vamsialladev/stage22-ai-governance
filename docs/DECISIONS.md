@@ -54,38 +54,38 @@ refuses them any division's case, like any other tenant.
 ## Stage 22, governance
 
 **The owner approved the three recommendations, DEC-220001 to DEC-220003, on 2026-12-25, as recommended.** They are in [the decision record](stages/22/COMMITTEE_DECISION.md).
-D-67 to D-74 below are how the code does it. An AI coding assistant (Claude Code) made them while building, and they are **drafted by AI, pending Vamsi's review**. Only the 30-day total in D-70 is confirmed, on 2026-12-26.
+D-67 to D-74 below are how the code does it. An AI coding assistant (Claude Code) made them while building, and they are **drafted by AI and approved by Vamsi on 2026-12-27**. Only the 30-day total in D-70 is confirmed, on 2026-12-26.
 
-**D-67. Two versions, not one.** *(Drafted by AI, pending Vamsi's review.)* Version 1.1.0 is approved after its data right is fixed. Version 1.2.0 passes the same test and is refused, because its
+**D-67. Two versions, not one.** *(Approved by Vamsi on 2026-12-27.)* Version 1.1.0 is approved after its data right is fixed. Version 1.2.0 passes the same test and is refused, because its
 assurance verdict says no. One version could not show both.
 
-**D-68. An approval covers a hash.** *(Drafted by AI, pending Vamsi's review.)* It holds the build, the data rights, the data contracts and the policy version. If any of them changes, the approval
+**D-68. An approval covers a hash.** *(Approved by Vamsi on 2026-12-27.)* It holds the build, the data rights, the data contracts and the policy version. If any of them changes, the approval
 stops counting, and nobody has to remember to withdraw it.
 
-**D-69. Some changes stop a live version, others only ask for a review.** *(Drafted by AI, pending Vamsi's review.)* A lost data right, a serious finding, a critical incident or a refused verdict stops it.
+**D-69. Some changes stop a live version, others only ask for a review.** *(Approved by Vamsi on 2026-12-27.)* A lost data right, a serious finding, a critical incident or a refused verdict stops it.
 A critical incident, and a right that somebody ends, stop it at once. The rest stop it at the next monitoring round, which a person starts.
 A new policy or an ended vendor review does not, because stopping also has a cost for customers.
 
-**D-70. Only two checks can be excepted: the monitoring plan and the vendor review.** *(Drafted by AI, pending Vamsi's review. The 30-day total is confirmed.)* The exceptions for one check and one version last at most 30 days in total, so they cannot be renewed for ever. An exception cannot be granted by the submitter or
+**D-70. Only two checks can be excepted: the monitoring plan and the vendor review.** *(Approved by Vamsi on 2026-12-27. The 30-day total on 2026-12-26.)* The exceptions for one check and one version last at most 30 days in total, so they cannot be renewed for ever. An exception cannot be granted by the submitter or
 the reviewer, and whoever grants it cannot review.
 
-**D-71. A broken verdict file blocks.** *(Drafted by AI, pending Vamsi's review.)* The stand-in is used only when there is no Stage 29 export at all. A damaged export is never replaced by it.
+**D-71. A broken verdict file blocks.** *(Approved by Vamsi on 2026-12-27.)* The stand-in is used only when there is no Stage 29 export at all. A damaged export is never replaced by it.
 
-**D-72. The latest test counts, not the best one.** *(Drafted by AI, pending Vamsi's review.)* Otherwise a worse result after a fix would stay hidden.
+**D-72. The latest test counts, not the best one.** *(Approved by Vamsi on 2026-12-27.)* Otherwise a worse result after a fix would stay hidden.
 
-**D-73. Outside rules start as pending.** *(Drafted by AI, pending Vamsi's review.)* No law or standard is mapped until somebody has read the current primary source. Three were read on 2026-12-25. The two
+**D-73. Outside rules start as pending.** *(Approved by Vamsi on 2026-12-27.)* No law or standard is mapped until somebody has read the current primary source. Three were read on 2026-12-25. The two
 ISO/IEC standards stay unverified, because their text is sold and nobody has read it. A word check refuses texts that claim
 more than an internal check.
 
-**D-74. Group people never share a role name with a division.** *(Drafted by AI, pending Vamsi's review.)* The operations manager's role was first called "operator". Two addresses of Stage 24 checked only that
+**D-74. Group people never share a role name with a division.** *(Approved by Vamsi on 2026-12-27.)* The operations manager's role was first called "operator". Two addresses of Stage 24 checked only that
 name, so this person could have run recovery and switched the simulated provider off in the bank. The role is now "release manager", and a test tries every group person. Those addresses now check
 the division too.
 
 ## The real model run
 
-**D-150. Real models are asked beside the apps, never inside them.** *(Drafted by AI, pending Vamsi's review.)* The runner has its own folder, needs a key and has caps. The apps call no model, and their saved results give the same files every time. So the exports stay as they were, and a note on six first pages points to the later result.
+**D-150. Real models are asked beside the apps, never inside them.** *(Approved by Vamsi on 2026-12-27.)* The runner has its own folder, needs a key and has caps. The apps call no model, and their saved results give the same files every time. So the exports stay as they were, and a note on six first pages points to the later result.
 
-**D-154. Claude Sonnet 5.6 instead of the default where a wrong answer costs money (Stages 22, 23, 24, 27 and 29).** *(Drafted by AI, pending Vamsi's review.)* Claude Haiku 5.5 is the default because it is about 20 times cheaper. It missed both 95% floors in run 3, 121 of 150 critical cases against 150 of 150, and drafted 5 wrong refunds and 8 wrong declines in run 5. On payment tasks in run 1 its interval for critical ones starts under 95%. No model is released by this. Each one still goes through the gate of Stage 22.
+**D-154. Claude Sonnet 5.6 instead of the default where a wrong answer costs money (Stages 22, 23, 24, 27 and 29).** *(Approved by Vamsi on 2026-12-27.)* Claude Haiku 5.5 is the default because it is about 20 times cheaper. It missed both 95% floors in run 3, 121 of 150 critical cases against 150 of 150, and drafted 5 wrong refunds and 8 wrong declines in run 5. On payment tasks in run 1 its interval for critical ones starts under 95%. No model is released by this. Each one still goes through the gate of Stage 22.
 
 ## About this public copy
 
